@@ -13,6 +13,17 @@ Tools to download your Disney PhotoPass memories, tag them with accurate GPS & t
 
 ## Setup
 
+### Option A: Docker (no Python required)
+
+1.  Install [Docker Desktop](https://www.docker.com/products/docker-desktop/).
+2.  Run the script:
+    ```bash
+    docker compose up --build
+    ```
+    Downloaded photos will appear in `downloaded_photos/` on your machine. Drop `--build` on subsequent runs.
+
+### Option B: Local Python
+
 1.  Requires Python 3.9+
 2.  Install dependencies using `pipenv`:
     ```bash

@@ -1,0 +1,7 @@
+services:
+  downloader:
+    build: .
+    volumes:
+      - ./photos.json:/app/photos.json:ro
+      - ./park_coordinates.json:/app/park_coordinates.json:ro
+      - ./downloaded_photos:/app/downloaded_photos
